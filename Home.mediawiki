@@ -12,7 +12,7 @@ This wiki mainly includes information regarding the configuration of this plugin
 * [[Show File]]
 * [[Show Actions]]
 
-Spot a mistake or ambiguous information? Please [https://github.com/Berehum/teacups/issues/new/choose open an issue] so it can be changed.
+Spot a mistake or ambiguous information in the wiki? Please [https://github.com/Berehum/teacups/issues/new/choose open an issue] so it can be changed.
 
 == FAQs ==
 
@@ -20,14 +20,14 @@ Spot a mistake or ambiguous information? Please [https://github.com/Berehum/teac
 
 :Many different [[show actions]] are provided. Follow the links there to see how to format them. If you want to add your own show actions, you can use the developer API.
 
-;Q. Can I use this plugin on a BungeeCord network/use MySQL?
+;Q. On which kind of servers can I use this plugin?
 
-:No, this plugin does not work with Bungeecord nor MySQL.
+:You can use this plugin on spigot or a spigot fork (paper, purpur).
 
 ;Q. Does this plugin support PlaceholderAPI?
 
-:No, it doesn't support PlaceholderAPI yet. But support may be added in the future.
+:Yes, it does.
 
 ;Q. I found a bug or have a feature request! Where do I report it?
 
-:Great! Go to the [https://github.com/Berehum/teacups/issues issue tracker] to report bugs or create feature requests.
+:You can do that at the [https://github.com/Berehum/teacups/issues issue tracker].
