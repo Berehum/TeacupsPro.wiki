@@ -6,14 +6,14 @@ To extends upon Teacups, you'll have to add this as a dependency. Unfortunately,
 ## Maven
 If you use maven you can add a Teacups.jar file to your maven repository by executing the following command:
 ```shell
-mvn install:install-file -Dfile=<path-to-teacups.jar> -DgroupId=io.github.berehum -DartifactId=teacups -Dversion=<teacups.jar-version> -Dpackaging=jar -DgeneratePom=true
+mvn install:install-file -Dfile=<path-to-teacups.jar> -DgroupId=io.github.berehum -DartifactId=teacupspro -Dversion=<teacups.jar-version> -Dpackaging=jar -DgeneratePom=true
 ```
 When you have executed it, you should be able to add the following dependency to your pom.xml:
 ```xml
 <dependencies>
     <dependency>
         <groupId>io.github.berehum</groupId>
-        <artifactId>teacups</artifactId>
+        <artifactId>teacupspro</artifactId>
         <version>your-version</version>
         <scope>provided</scope>
     </dependency>
