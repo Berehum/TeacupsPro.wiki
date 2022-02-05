@@ -1,11 +1,12 @@
 __NOTOC__
-= Teacups =
+= TeacupsPro =
 
-Welcome to the Teacups Wiki!
+Welcome to the TeacupsPro Wiki!
 
 This wiki mainly includes information regarding the configuration of this plugin.
 
 '''🌟 Recommended Articles'''
+* [[Setup]]
 * [[Commands]]
 * [[Config]]
 * [[Teacup File]]
@@ -28,6 +29,6 @@ Spot a mistake or ambiguous information in the wiki? Please [https://github.com/
 
 :Yes, it does.
 
-;Q. I found a bug or have a feature request! Where do I report it?
+;Q. I found a bug or have a feature request! Where do I report or request it?
 
 :You can do that at the [https://github.com/Berehum/teacups/issues issue tracker].
