@@ -48,10 +48,18 @@ ALIASES = kickall
 ### lock
 Lock or unlock the teacup.
 ```yml
-ALIASES = none!
+ALIASES = setlock, locked
 
 <time> lock true
 <time> lock false
+```
+### player input
+Enable or disable player input for the teacup's carts. If player input is enabled, the player will be able to rotate their cart. The rpm showactions and commands **won't** work whilst player input is enabled.
+```yml
+ALIASES = steering, input, setplayerinput
+
+<time> playerinput true
+<time> playerinput false
 ```
 ### console
 Execute a command as console.
@@ -67,7 +75,7 @@ ALIASES = playercmd, playercommand
 
 <time> player <your command>
 ```
-### actionbar
+### action bar
 Sends an actionbar to all players.
 ```yml
 ALIASES = bar
