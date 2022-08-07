@@ -206,7 +206,7 @@ This is the name of the item you want the model to be. You have to use the name 
 ### modeldata
 `NOT-MANDATORY!`
 `Value: Integer (Your custom model data integer value)`
-This setting will only be of use if you use a resource pack to provide custom models. If you want this model to use such a custom model, and it uses custom model data for it. The you can set this number to the number which you have used for the custom model data of that model in the resource pack. [More info regarding custom model data](https://mcmodels.net/how-to-tutorials/resource-pack-tutorials/what-is-custommodeldata-2/).
+This setting will only be of use if you use a resource pack to provide custom models. If you want this model to use such a custom model, and it uses custom model data for it. Then you can set this number to the number which you have used for the custom model data of that model in the resource pack. [More info regarding custom model data](https://mcmodels.net/how-to-tutorials/resource-pack-tutorials/what-is-custommodeldata-2/).
 
 ## An example of a teacup file
 ```yml
@@ -217,6 +217,10 @@ settings:
     y: 5
     z: -60.5
   radius: 10
+  #player-input is not mandatory if you don't use the playerinput showaction
+  player-input:
+    sensitivity: 1
+    rpm-limit: 30
   show:
     auto-start-delay: 15
     default-show: defaultshow
