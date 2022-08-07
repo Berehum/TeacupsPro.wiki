@@ -11,6 +11,9 @@ settings:
     x: -173.5
     y: 5
     z: -60.5
+  player-input:
+    sensitivity: 1
+    rpm-limit: 30
   show:
     auto-start-delay: 15
     default-show: defaultshow
@@ -39,6 +42,21 @@ The y-coordinate of the location where the teacup should spawn.
 ##### z
 `Value: Double (Z-coordinate of the location, can be negative)`
 The z-coordinate of the location where the teacup should spawn.
+
+#### player-input
+The settings of this teacup regarding player input (players rotating their carts).
+```yml
+settings:
+  player-input:
+    sensitivity: 1
+    rpm-limit: 30
+```
+##### sensitivity
+`Value: Integer (rpm)` `!THIS MIGHT CHANGE TO A DOUBLE IN THE FUTURE!`
+With how much rpm the cart's rpm should increase when the STEER_VEHICLE packet is received (when the player is steering). I would recommend you to just experiment with this value.
+##### rpm-limit
+`Value: Integer (rpm)`
+The max rpm when player-input is enabled.
 
 #### show
 The settings of this teacup regarding shows.
